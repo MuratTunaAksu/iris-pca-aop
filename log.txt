@@ -1,0 +1,13 @@
+[11:51:14] [BAŞLADI] veriYukle
+[11:51:14] [BİTTİ] veriYukle başarıyla tamamlandı.
+[11:51:14] [PERFORMANS] Metod: veriYukle       | Süre:   37 ms | Bellek Değişimi: +689 KB
+[11:51:14] [BAŞLADI] veriOnIsleme
+[11:51:14] [BİTTİ] veriOnIsleme başarıyla tamamlandı.
+[11:51:14] [PERFORMANS] Metod: veriOnIsleme    | Süre:    1 ms | Bellek Değişimi: +0 KB
+[11:51:14] [BAŞLADI] pcaUygula
+[11:51:14] [BİTTİ] pcaUygula başarıyla tamamlandı.
+[11:51:14] [PERFORMANS] Metod: pcaUygula       | Süre:   60 ms | Bellek Değişimi: +1422 KB
+[11:51:14] [BAŞLADI] grafikCiz
+[11:51:15] [BİTTİ] grafikCiz başarıyla tamamlandı.
+[11:51:15] [PERFORMANS] Metod: grafikCiz       | Süre:  552 ms | Bellek Değişimi: +7461 KB
+[11:51:15] [BAŞLADI] veriOnIsleme
